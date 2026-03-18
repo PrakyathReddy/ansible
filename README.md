@@ -446,3 +446,4 @@ AWS Secrets Manager
 ### Policy as code on AWS
 
 implement requirement for bucket versioning 
+pending
